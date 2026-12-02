@@ -3,34 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy policy for the Mac Tab Launcher Chrome extension.">
-  <title>Privacy Policy — Mac Tab Launcher</title>
+  <meta name="description" content="Privacy policy for the ArchiTab Chrome extension.">
+  <title>Privacy Policy — ArchiTab</title>
   <style>body{font-family:system-ui,-apple-system,sans-serif;line-height:1.65;max-width:760px;margin:3rem auto;padding:0 1.25rem;color:#222}h1,h2{line-height:1.25}h2{margin-top:2rem}a{color:#5136b4}</style>
 </head>
 <body>
   <main>
-    <h1>Privacy Policy — Mac Tab Launcher</h1>
-    <p>Effective date: November 26, 2026</p>
+    <h1>Privacy Policy — ArchiTab</h1>
+    <p>Effective date: December 2, 2026</p>
     <h2>Overview</h2>
-    <p>Mac Tab Launcher is a Chrome extension designed to provide a visual interface for managing open browser tabs.</p>
+    <p>ArchiTab is a Chrome extension designed to provide a visual workspace for managing browser tabs, organizing browsing sessions, creating whiteboards, collaborating with other users and connecting a mobile device as a live camera.</p>
+    <p>ArchiTab includes the following features:</p>
+    <ul>
+      <li>Visual tab management.</li>
+      <li>Tab grouping and split-view functionality.</li>
+      <li>IdeaBoard personal and collaborative whiteboards.</li>
+      <li>Paper Connect mobile camera streaming.</li>
+    </ul>
     <h2>Data Access and Usage</h2>
-    <p>The extension accesses the following information solely to provide its core functionality:</p>
-    <ul><li>Open browser tab titles.</li><li>Open browser tab URLs.</li><li>Website favicons.</li><li>Active tab status.</li><li>Browser tab group names and colors.</li></ul>
-    <p>This information is processed locally within the user's browser.</p>
-    <h2>Data Storage</h2>
-    <p>Mac Tab Launcher does not maintain a browsing history database or transmit tab information to a developer-operated backend. Local browser storage may be used to retain appearance preferences and recent tab IDs for shortcut functionality. Whiteboard drawings and embedded images are stored locally in the browser.</p>
+    <p>ArchiTab accesses the following information solely to provide its functionality:</p>
+    <ul>
+      <li>Open browser tab titles and URLs.</li>
+      <li>Website favicons.</li>
+      <li>Active tab status.</li>
+      <li>Browser tab group names and colors.</li>
+      <li>Recent tab identifiers.</li>
+      <li>A temporary image of the visible active tab when the launcher is opened, used to create its blurred background.</li>
+    </ul>
+    <p>Browser tab information is processed locally within the user&#x27;s browser and is not transmitted to ArchiBridge.</p>
+    <p>The temporary background image is not permanently stored or transmitted by the launcher.</p>
+    <h2>Local Data Storage</h2>
+    <p>ArchiTab may use local browser storage to retain:</p>
+    <ul>
+      <li>User preferences and appearance settings.</li>
+      <li>Recent tab identifiers.</li>
+      <li>Personal whiteboard drawings and embedded images.</li>
+      <li>Application configuration and server preferences.</li>
+    </ul>
+    <p>ArchiTab does not maintain a developer-operated browsing history database.</p>
+    <h2>IdeaBoard</h2>
+    <p>IdeaBoard provides personal whiteboard and optional collaborative whiteboard functionality.</p>
+    <p>Personal whiteboard drawings and embedded images are processed locally within the user&#x27;s browser.</p>
+    <p>When a user initiates or joins a collaborative session, ArchiBridge processes room identifiers, participant connection information and WebRTC signaling messages to establish connections between participants.</p>
+    <p>Whiteboard drawings, embedded images and pointer activity are exchanged directly between connected participants using WebRTC.</p>
+    <p>ArchiBridge is not designed to store collaborative whiteboard content.</p>
+    <p>Participants may receive and retain content shared during a collaborative session. Users should share invitation links only with trusted participants.</p>
+    <h2>Paper Connect</h2>
+    <p>Paper Connect allows users to connect a compatible mobile device as a live camera.</p>
+    <p>The mobile browser requests camera access only when the user initiates camera functionality and grants the required browser permission.</p>
+    <p>ArchiBridge exchanges room identifiers and connection information required to establish a WebRTC connection between devices.</p>
+    <p>Camera streams are transmitted directly between connected devices using WebRTC. ArchiBridge is not designed to receive, record or store camera streams.</p>
+    <p>Users can stop camera sharing by ending the session or closing the relevant browser page.</p>
+    <h2>Cloud Infrastructure — ArchiBridge</h2>
+    <p>ArchiTab uses ArchiBridge to support optional Paper Connect and IdeaBoard collaboration features.</p>
+    <p>ArchiBridge is hosted on Render and is accessible at:</p>
+    <p><a href="https://archibridge.onrender.com">https://archibridge.onrender.com</a></p>
+    <p>ArchiBridge provides:</p>
+    <ul>
+      <li>Guest-facing application pages.</li>
+      <li>Temporary room management.</li>
+      <li>Participant connection management.</li>
+      <li>WebRTC signaling.</li>
+    </ul>
+    <p>When users access ArchiBridge, the server and its hosting provider may process technical connection information, including IP addresses, HTTP request information, room identifiers and WebRTC signaling metadata.</p>
+    <p>Temporary room information is used to establish and manage collaboration sessions. Hosting providers may retain operational and security logs according to their own policies.</p>
+    <p>Render&#x27;s privacy policy is available at:</p>
+    <p><a href="https://render.com/privacy">https://render.com/privacy</a></p>
+    <h2>Peer-to-Peer Communication</h2>
+    <p>Paper Connect and IdeaBoard collaboration use WebRTC peer-to-peer communication.</p>
+    <p>WebRTC connection establishment may expose network connection information, including IP addresses, to connected participants.</p>
+    <p>Users should establish connections and share room invitations only with people they trust.</p>
     <h2>External Resources</h2>
-    <p>The extension may retrieve website favicon images from external websites to display recognizable website icons. These requests may be subject to the respective websites' privacy policies. Optional Excalidraw features may open external websites or request external resources when used.</p>
+    <p>ArchiTab uses Chrome&#x27;s favicon functionality to display recognizable website icons.</p>
+    <p>Optional Excalidraw functionality may open external websites or request external resources when explicitly used.</p>
+    <p>External websites and services are subject to their respective privacy policies.</p>
     <h2>Data Sharing</h2>
-    <p>Mac Tab Launcher does not sell user data, use it for advertising, or share it with data brokers.</p>
+    <p>ArchiTab does not:</p>
+    <ul>
+      <li>Sell user data.</li>
+      <li>Use user data for advertising.</li>
+      <li>Share user data with data brokers.</li>
+      <li>Use browsing activity for advertising or user profiling.</li>
+    </ul>
+    <p>Information is exchanged with connected participants and infrastructure providers only as necessary to provide the requested functionality.</p>
     <h2>Analytics and Tracking</h2>
-    <p>The extension does not use analytics, advertising trackers or user profiling.</p>
+    <p>ArchiTab does not include application-level analytics, advertising trackers or user profiling systems.</p>
+    <p>Infrastructure providers may maintain operational and security logs necessary to deliver their services.</p>
     <h2>Permissions</h2>
-    <p>The <code>tabs</code> and <code>tabGroups</code> permissions are used to provide visual tab management, searching, filtering, switching, closing and split-view functionality. The <code>storage</code> permission is used for recent-tab shortcuts.</p>
+    <p>ArchiTab requests the following Chrome permissions:</p>
+    <ul>
+      <li><strong>tabs:</strong> Access and manage open browser tabs, including tab titles and URLs, for visual tab management, searching, switching and split-view functionality.</li>
+      <li><strong>activeTab:</strong> Access the visible active tab to generate the temporary blurred launcher background.</li>
+      <li><strong>tabGroups:</strong> Display, organize and filter browser tab groups.</li>
+      <li><strong>storage:</strong> Retain user preferences, recent tab identifiers, local application data and whiteboard content.</li>
+      <li><strong>favicon:</strong> Display website icons using Chrome&#x27;s favicon functionality.</li>
+    </ul>
+    <p>These permissions are used solely to support ArchiTab&#x27;s functionality.</p>
+    <h2>Data Retention and Deletion</h2>
+    <p>Locally stored information may remain in the user&#x27;s browser until it is deleted through the application, cleared from browser storage or removed by uninstalling the extension.</p>
+    <p>ArchiBridge maintains temporary room information for collaboration and connection management.</p>
+    <p>Infrastructure logs may be retained according to the hosting provider&#x27;s operational and security policies.</p>
+    <h2>Limited Use Disclosure</h2>
+    <p>ArchiTab&#x27;s use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
     <h2>Changes to This Policy</h2>
-    <p>This privacy policy may be updated to reflect future changes to the extension.</p>
+    <p>This privacy policy may be updated to reflect future changes to ArchiTab, its features or supporting infrastructure.</p>
     <h2>Contact</h2>
-    <p>For privacy-related questions or concerns, please contact <a href="mailto:mail4bharane@gmail.com">mail4bharane@gmail.com</a>.</p>
+    <p>For privacy-related questions or concerns, please contact:</p>
+    <p><a href="mailto:mail4bharane@gmail.com">mail4bharane@gmail.com</a></p>
   </main>
 </body>
 </html>
