@@ -130,6 +130,7 @@ ArchiTab requests the following Chrome permissions:
 - **tabGroups:** Display, organize and filter browser tab groups.
 - **storage:** Retain user preferences, recent tab identifiers, local application data and whiteboard content.
 - **favicon:** Display website icons using Chrome's favicon functionality.
+- **Host permission (https://archibridge.onrender.com/*):** Allows ArchiTab to communicate with the ArchiBridge backend for user-initiated IdeaBoard collaboration and Paper Connect sessions, including room management and connection signaling.
 
 These permissions are used solely to support ArchiTab's functionality.
 
